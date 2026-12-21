@@ -1,6 +1,6 @@
 # Awesome-Marketing-Personalization-Optimization
 
-# Top Marketplace Payment Infrastructure Ecosystem
+## Top Marketplace Payment Infrastructure Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Split Payments, Seller Onboarding & Self-Hosted Marketplace Payout Rails*  
