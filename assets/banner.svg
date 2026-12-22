@@ -1,0 +1,271 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#312e81;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f472b6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle text -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#34d399;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing orbs -->
+    <radialGradient id="orbGradient1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f472b6;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#f472b6;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orbGradient2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orbGradient3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#34d399;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#34d399;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orbGradient4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#fbbf24;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orbGradient5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a78bfa;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#a78bfa;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+    </pattern>
+    
+    <!-- Animation keyframes for floating orbs -->
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0,0; 30,-20; -20,30; 0,0" 
+      dur="20s" 
+      repeatCount="indefinite" 
+      id="orb1Anim" />
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0,0; -25,15; 20,-25; 0,0" 
+      dur="25s" 
+      repeatCount="indefinite" 
+      id="orb2Anim" />
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0,0; 15,-30; -15,20; 0,0" 
+      dur="18s" 
+      repeatCount="indefinite" 
+      id="orb3Anim" />
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0,0; -20,-15; 25,10; 0,0" 
+      dur="22s" 
+      repeatCount="indefinite" 
+      id="orb4Anim" />
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0,0; 10,25; -30,-10; 0,0" 
+      dur="15s" 
+      repeatCount="indefinite" 
+      id="orb5Anim" />
+    
+    <!-- Pulse animation for orbs -->
+    <animate 
+      attributeName="r" 
+      values="80; 120; 80" 
+      dur="8s" 
+      repeatCount="indefinite" 
+      id="pulse1" />
+    <animate 
+      attributeName="r" 
+      values="60; 100; 60" 
+      dur="10s" 
+      repeatCount="indefinite" 
+      id="pulse2" />
+    <animate 
+      attributeName="r" 
+      values="70; 110; 70" 
+      dur="7s" 
+      repeatCount="indefinite" 
+      id="pulse3" />
+    <animate 
+      attributeName="r" 
+      values="90; 130; 90" 
+      dur="9s" 
+      repeatCount="indefinite" 
+      id="pulse4" />
+    <animate 
+      attributeName="r" 
+      values="50; 90; 50" 
+      dur="11s" 
+      repeatCount="indefinite" 
+      id="pulse5" />
+    
+    <!-- Opacity animation for subtle shimmer -->
+    <animate 
+      attributeName="opacity" 
+      values="0.3; 0.6; 0.3" 
+      dur="6s" 
+      repeatCount="indefinite" 
+      id="shimmer1" />
+    <animate 
+      attributeName="opacity" 
+      values="0.2; 0.5; 0.2" 
+      dur="7s" 
+      repeatCount="indefinite" 
+      id="shimmer2" />
+    <animate 
+      attributeName="opacity" 
+      values="0.25; 0.55; 0.25" 
+      dur="5s" 
+      repeatCount="indefinite" 
+      id="shimmer3" />
+    <animate 
+      attributeName="opacity" 
+      values="0.35; 0.65; 0.35" 
+      dur="8s" 
+      repeatCount="indefinite" 
+      id="shimmer4" />
+    <animate 
+      attributeName="opacity" 
+      values="0.15; 0.45; 0.15" 
+      dur="9s" 
+      repeatCount="indefinite" 
+      id="shimmer5" />
+    
+    <!-- Floating particles animation -->
+    <animateTransform 
+      attributeName="transform" 
+      type="translate" 
+      values="0,300; 0,-300" 
+      dur="30s" 
+      repeatCount="indefinite" 
+      id="particleFall" />
+    
+    <!-- Wave animation for bottom accent -->
+    <animate 
+      attributeName="d" 
+      values="M 0,280 Q 300,240 600,280 T 1200,280 L 1200,300 L 0,300 Z; M 0,280 Q 300,320 600,280 T 1200,280 L 1200,300 L 0,300 Z; M 0,280 Q 300,240 600,280 T 1200,280 L 1200,300 L 0,300 Z" 
+      dur="8s" 
+      repeatCount="indefinite" 
+      id="waveAnim" />
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  <rect width="1200" height="300" fill="url(#gridPattern)"/>
+  
+  <!-- Animated floating orbs (background) -->
+  <g filter="url(#blur)">
+    <circle cx="200" cy="100" r="80" fill="url(#orbGradient1)">
+      <animateTransform href="#orb1Anim" attributeName="transform" type="translate" values="0,0; 30,-20; -20,30; 0,0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="80; 120; 80" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3; 0.6; 0.3" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="80" r="60" fill="url(#orbGradient2)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -25,15; 20,-25; 0,0" dur="25s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="60; 100; 60" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2; 0.5; 0.2" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="220" r="70" fill="url(#orbGradient3)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 15,-30; -15,20; 0,0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="70; 110; 70" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.55; 0.25" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="250" r="90" fill="url(#orbGradient4)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -20,-15; 25,10; 0,0" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="90; 130; 90" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35; 0.65; 0.35" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="100" cy="200" r="50" fill="url(#orbGradient5)">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 10,25; -30,-10; 0,0" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="50; 90; 50" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15; 0.45; 0.15" dur="9s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Subtle animated particles -->
+  <g opacity="0.4">
+    <circle cx="150" cy="50" r="2" fill="#fbbf24">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.6; 0" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="100" r="1.5" fill="#60a5fa">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="25s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.5; 0" dur="25s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="150" r="2" fill="#34d399">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.7; 0" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="80" r="1.5" fill="#f472b6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.5; 0" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="180" r="2" fill="#a78bfa">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.6; 0" dur="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="60" r="1.5" fill="#fbbf24">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="17s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.5; 0" dur="17s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="250" cy="250" r="2" fill="#60a5fa">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="23s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.7; 0" dur="23s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="220" r="1.5" fill="#34d399">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-300" dur="19s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.5; 0" dur="19s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Animated wave at bottom -->
+  <path fill="rgba(251,191,36,0.15)">
+    <animate attributeName="d" values="M 0,280 Q 300,240 600,280 T 1200,280 L 1200,300 L 0,300 Z; M 0,280 Q 300,320 600,280 T 1200,280 L 1200,300 L 0,300 Z; M 0,280 Q 300,240 600,280 T 1200,280 L 1200,300 L 0,300 Z" dur="8s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g style="pointer-events: none;">
+    <!-- Title -->
+    <text x="600" y="130" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+      Awesome Marketing Personalization &amp; Optimization
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5px">
+      Curated SaaS &amp; Open-Source Tools for Experimentation, CDP &amp; Personalization
+    </text>
+    
+    <!-- Divider line with gradient -->
+    <line x1="400" y1="210" x2="800" y2="210" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    
+    <!-- Tech tags -->
+    <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.7)">
+      <text x="600" y="240" text-anchor="middle" letter-spacing="0.3px">
+        <tspan fill="#fbbf24">🧪 Experimentation</tspan>  •  <tspan fill="#60a5fa">📊 Customer Data Platforms</tspan>  •  <tspan fill="#34d399">🎯 Real-time Personalization</tspan>  •  <tspan fill="#a78bfa">🔧 Self-Hosted / Open Source</tspan>
+      </text>
+    </g>
+    
+    <!-- Last updated -->
+    <text x="600" y="270" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="rgba(255,255,255,0.5)">
+      Last updated: December 2026  |  Community-curated  |  Contributions welcome! 🚀
+    </text>
+  </g>
+</svg>
