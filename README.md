@@ -6,9 +6,7 @@
 
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
-
 *Focused on Experimentation, Customer Data Platforms & Self-Hosted Personalization Engines*  
-
 **Last updated: March 2026**
 
 
@@ -45,63 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-- **[Adobe Target](https://business.adobe.com/products/target/adobe-target.html)**  
-
-  **Enterprise personalization and experimentation**—A/B testing, multivariate tests, auto-targeting, and recommendations. **Pricing**: monthly activity impressions; reference pricing **$120K–$180K/year** for up to 50M impressions, **$180K–$360K/year** for 50M–200M, **$300K–$720K/year** for 200M–1B . Benchmark negotiated rates are **40% lower** at each tier . **Best for**: enterprises already on Adobe Experience Cloud wanting tight Analytics and CDP integration.
-
-
-
-- **[Optimizely](https://www.optimizely.com/)**  
-
-  **Enterprise experimentation with visual editor and full-stack capabilities**. **Pricing**: custom contracts—**rarely under $30K/year**; **$30K–$100K/year** for 10M–100M events, **$100K–$400K/year** for 100M–1B, **$400K+/year** above 1B . Consistently higher absolute price than Statsig for the same volume—the premium pays for marketing-led ergonomics, visual editor, and personalization . **Best for**: marketing-led teams wanting no-code experimentation with big-company budgets.
-
-
-
-- **[Dynamic Yield (Mastercard)](https://www.dynamicyield.com/)**  
-
-  **AI experience platform**—personalization and experimentation for web and mobile. Named a **Gartner Leader** in 2024–2025 . **Pricing**: enterprise negotiated; part of the **$50K–$300K+/year** AI experience platform category . **Best for**: enterprise retail and brands needing experimentation and personalization in one platform with strong analytics.
-
-
-
-- **[Kameleoon](https://www.kameleoon.com/)**  
-
-  **Experimentation and personalization with prompt-based (PBX) editor**. **PBX pricing**: **30 credits/month** covers **15–30 experiments**; **100 credits** covers **50–100**; **200 credits** covers **100–200** . **Free trial**: 30 days, 10 credits, up to 5,000 MTU . **Enterprise**: 360–3,600 credits/year or custom, delivered upfront . **Best for**: teams wanting AI-driven targeting with credit-based prompt experimentation.
-
-
-
-- **[VWO](https://vwo.com/)**  
-
-  **Visual editor + experiments** for marketing-led teams who don't want to code. **Pricing**: MTU-based; Growth, Pro, and Enterprise require custom quotes. Buyers with **50K–500K MTUs** and multiple modules commonly see **mid-five to low-six figures** annually . **Best for**: teams wanting an all-in-one experimentation suite with visual editing.
-
-
-
-- **[AB Tasty](https://www.abtasty.com/)**  
-
-  **Experimentation and personalization with transparent self-serve pricing**. **Starter $34/month** (annual $39) covers **5,000 tested visitors/month**; **Plus $120/month** (annual $140) covers **40,000**; **Pro $370/month** (annual $390) covers **200,000** . Unused credits carry over for one year; tests suspend when credits are exhausted . **Best for**: teams wanting transparent pricing with visual editing and content personalization.
-
-
-
-- **[LaunchDarkly](https://launchdarkly.com/)**  
-
-  **Feature flag platform with experimentation**. **Starter $8.33/seat/month** (annual); **Pro $16.67/seat/month** (annual) adds experimentation and data export; **Enterprise** adds workflows, approvals, SAML/SCIM, and custom roles . **Best for**: enterprises already paying for LaunchDarkly flags—experimentation is an additional cost.
-
-
-
-- **[Bloomreach](https://www.bloomreach.com/)**  
-
-  **Commerce experience platform** with AI-driven product recommendations and personalized search. **Pricing**: quote-based on **monthly unique visitors (MUVs)** and **billable profiles**—not per-seat or feature-gated . **No free tier**; entry-level starts with a single channel like email . **Best for**: e-commerce brands wanting personalized search and recommendations.
-
-
-
-- **[Insider](https://useinsider.com/)**  
-
-  **AI-native growth management platform**—web personalization, predictive segmentation, and 12+ channels. **Pricing**: **$50K–$100K+/year**, all-inclusive with web personalization and AI recommendations in base price . **Best for**: web-heavy businesses wanting more capabilities at lower total cost than Salesforce Marketing Cloud .
-
-
-
-- **[Oracle Fusion Unity (CDP)](https://www.oracle.com/)**  
-
-  **Enterprise CDP grounded in Oracle Fusion ERP data**. **Published list pricing**: **$40 per 1,000 profiles/year** with a **5,000-unit minimum**—floor of **5 million profiles at ~$200K/year** . Behavioral sessions bill separately at **$7.50 per 1,000 pooled sessions**; Fusion Marketing Orchestration is **$50 per 10,000 contacts/year** with a 1,200-unit minimum (~$60K/year) . **Standard term**: three years. **Critical caveat**: Oracle's own Forrester study shows **internal effort at ~57% of three-year cost**—the license is the minority of the bill . **Best for**: Oracle Fusion customers wanting CDP grounded in ERP data—accepting enterprise-only economics and significant implementation effort.
+| Company | Product | Company Size (Valuation/Revenue) | Description |
+|---------|---------|----------------------------------|-------------|
+| **Oracle** | [Oracle Fusion Unity (CDP)](https://www.oracle.com/) | **~$400B market cap** (public, NYSE: ORCL) | **Enterprise CDP grounded in Oracle Fusion ERP data**. **Published list pricing**: **$40 per 1,000 profiles/year** with a **5,000-unit minimum**—floor of **5 million profiles at ~$200K/year**. Behavioral sessions bill separately at **$7.50 per 1,000 pooled sessions**; Fusion Marketing Orchestration is **$50 per 10,000 contacts/year** with a 1,200-unit minimum (~$60K/year). **Standard term**: three years. **Critical caveat**: Oracle's own Forrester study shows **internal effort at ~57% of three-year cost**—the license is the minority of the bill. **Best for**: Oracle Fusion customers wanting CDP grounded in ERP data—accepting enterprise-only economics and significant implementation effort. |
+| **Mastercard** | [Dynamic Yield](https://www.dynamicyield.com/) | **~$400B market cap** (public, NYSE: MA) | **AI experience platform**—personalization and experimentation for web and mobile. Named a **Gartner Leader** in 2024–2025. **Pricing**: enterprise negotiated; part of the **$50K–$300K+/year** AI experience platform category. **Best for**: enterprise retail and brands needing experimentation and personalization in one platform with strong analytics. |
+| **Adobe** | [Adobe Target](https://business.adobe.com/products/target/adobe-target.html) | **~$200B market cap** (public, NASDAQ: ADBE) | **Enterprise personalization and experimentation**—A/B testing, multivariate tests, auto-targeting, and recommendations. **Pricing**: monthly activity impressions; reference pricing **$120K–$180K/year** for up to 50M impressions, **$180K–$360K/year** for 50M–200M, **$300K–$720K/year** for 200M–1B. Benchmark negotiated rates are **40% lower** at each tier. **Best for**: enterprises already on Adobe Experience Cloud wanting tight Analytics and CDP integration. |
+| **LaunchDarkly** | [LaunchDarkly](https://launchdarkly.com/) | **~$3B valuation** (private, Series F 2022) | **Feature flag platform with experimentation**. **Starter $8.33/seat/month** (annual); **Pro $16.67/seat/month** (annual) adds experimentation and data export; **Enterprise** adds workflows, approvals, SAML/SCIM, and custom roles. **Best for**: enterprises already paying for LaunchDarkly flags—experimentation is an additional cost. |
+| **Bloomreach** | [Bloomreach](https://www.bloomreach.com/) | **~$2.4B valuation** (private, Series E 2022) | **Commerce experience platform** with AI-driven product recommendations and personalized search. **Pricing**: quote-based on **monthly unique visitors (MUVs)** and **billable profiles**—not per-seat or feature-gated. **No free tier**; entry-level starts with a single channel like email. **Best for**: e-commerce brands wanting personalized search and recommendations. |
+| **Insider** | [Insider](https://useinsider.com/) | **~$1.2B valuation** (private, Series D 2022) | **AI-native growth management platform**—web personalization, predictive segmentation, and 12+ channels. **Pricing**: **$50K–$100K+/year**, all-inclusive with web personalization and AI recommendations in base price. **Best for**: web-heavy businesses wanting more capabilities at lower total cost than Salesforce Marketing Cloud. |
+| **Optimizely** | [Optimizely](https://www.optimizely.com/) | **~$400M–$500M valuation** (private, rebranded from Episerver 2021) | **Enterprise experimentation with visual editor and full-stack capabilities**. **Pricing**: custom contracts—**rarely under $30K/year**; **$30K–$100K/year** for 10M–100M events, **$100K–$400K/year** for 100M–1B, **$400K+/year** above 1B. Consistently higher absolute price than Statsig for the same volume—the premium pays for marketing-led ergonomics, visual editor, and personalization. **Best for**: marketing-led teams wanting no-code experimentation with big-company budgets. |
+| **AB Tasty** | [AB Tasty](https://www.abtasty.com/) | **~$200M valuation** (private, Series C 2021) | **Experimentation and personalization with transparent self-serve pricing**. **Starter $34/month** (annual $39) covers **5,000 tested visitors/month**; **Plus $120/month** (annual $140) covers **40,000**; **Pro $370/month** (annual $390) covers **200,000**. Unused credits carry over for one year; tests suspend when credits are exhausted. **Best for**: teams wanting transparent pricing with visual editing and content personalization. |
+| **VWO (Wingify)** | [VWO](https://vwo.com/) | **~$50M+ ARR** (private, bootstrapped) | **Visual editor + experiments** for marketing-led teams who don't want to code. **Pricing**: MTU-based; Growth, Pro, and Enterprise require custom quotes. Buyers with **50K–500K MTUs** and multiple modules commonly see **mid-five to low-six figures** annually. **Best for**: teams wanting an all-in-one experimentation suite with visual editing. |
+| **Kameleoon** | [Kameleoon](https://www.kameleoon.com/) | **~$100M–$200M valuation** (private) | **Experimentation and personalization with prompt-based (PBX) editor**. **PBX pricing**: **30 credits/month** covers **15–30 experiments**; **100 credits** covers **50–100**; **200 credits** covers **100–200**. **Free trial**: 30 days, 10 credits, up to 5,000 MTU. **Enterprise**: 360–3,600 credits/year or custom, delivered upfront. **Best for**: teams wanting AI-driven targeting with credit-based prompt experimentation. |
 
 
 
@@ -155,6 +108,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+
+
 - **FeatBit** — Open-source feature flagging and experimentation platform—self-hosted or cloud, unlimited team members, projects, and environments in the free open-source version. **Best for**: teams wanting feature-flag-heavy experimentation with data ownership.
 
 - **Unleash** — Open-source feature flag platform—privacy-first architecture (no user PII leaves your infrastructure), remote configuration, and SDKs. **Best for**: teams wanting lightweight feature flags with on-premises hosting; does not provide full A/B test management end-to-end.
@@ -170,6 +125,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 ## How to Contribute
+
+
 
 
 
@@ -191,23 +148,27 @@ Star the repo if you find it useful!
 
 
 
+
+
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - **Open-source experimentation requires engineering involvement**: Tools like GrowthBook, PostHog, and Unleash rely on SDKs and code integration rather than visual drag-and-drop editors. Marketing-led teams wanting no-code experimentation should evaluate AB Tasty, VWO, or Optimizely instead.
 
-- **Adobe Target pricing is benchmark-negotiable**: Reference pricing is **$120K–$180K/year** for up to 50M impressions, but benchmark negotiated rates are **40% lower** at each tier. Requesting an Optimizely comparison during renewal typically achieves **22–32% Target renewal discounts** vs. the initial proposal .
+- **Adobe Target pricing is benchmark-negotiable**: Reference pricing is **$120K–$180K/year** for up to 50M impressions, but benchmark negotiated rates are **40% lower** at each tier. Requesting an Optimizely comparison during renewal typically achieves **22–32% Target renewal discounts** vs. the initial proposal.
 
-- **Oracle Fusion Unity has a high floor and hidden effort costs**: Published list pricing starts at **~$200K/year** for 5 million profiles before sessions, activation, or services. Oracle's own Forrester study puts **internal effort at ~57% of three-year cost**—the license is the minority of the bill .
+- **Oracle Fusion Unity has a high floor and hidden effort costs**: Published list pricing starts at **~$200K/year** for 5 million profiles before sessions, activation, or services. Oracle's own Forrester study puts **internal effort at ~57% of three-year cost**—the license is the minority of the bill.
 
-- **Bloomreach has no free tier and no per-seat pricing**: Pricing is tied to **monthly unique visitors (MUVs)** and **billable profiles**—not seats or features. Two brands of the same size pay the same regardless of team size .
+- **Bloomreach has no free tier and no per-seat pricing**: Pricing is tied to **monthly unique visitors (MUVs)** and **billable profiles**—not seats or features. Two brands of the same size pay the same regardless of team size.
 
-- **Insider is all-inclusive at $50K–$100K+/year**: Web personalization and AI recommendations are included in the base price, unlike Salesforce Marketing Cloud where Interaction Studio is an expensive add-on—total SFMC cost often reaches **$100K–$400K+/year** .
+- **Insider is all-inclusive at $50K–$100K+/year**: Web personalization and AI recommendations are included in the base price, unlike Salesforce Marketing Cloud where Interaction Studio is an expensive add-on—total SFMC cost often reaches **$100K–$400K+/year**.
 
-- **AB Tasty's credits carry over**: Unused visitor credits are valid for **one year**—you can pause testing for a month and resume later. Tests suspend when credits are exhausted, but data is preserved .
+- **AB Tasty's credits carry over**: Unused visitor credits are valid for **one year**—you can pause testing for a month and resume later. Tests suspend when credits are exhausted, but data is preserved.
 
 
 
 ---
+
+
 
 
 
